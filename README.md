@@ -31,3 +31,7 @@ Uma Pokédex totalmente funcional e interativa, inspirada no design dos jogos cl
 - **CSS3** (Flexbox, Grid, Animações, Media Queries)
 - **JavaScript (ES6+)** (Async/Await, Fetch API, Manipulação do DOM)
 - **[PokéAPI](https://pokeapi.co/)** como fonte de dados.
+
+## Licença
+
+Distribuído sob a licença MIT. Veja o arquivo [LICENSE](LICENSE).
